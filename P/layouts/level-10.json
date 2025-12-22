@@ -13,12 +13,14 @@
     "gridType": "rectangular",
     "gridWidth": 32,
     "gridHeight": 32,
+    "gridDepth": 32,
     "gridOffsetX": 0,
     "gridOffsetY": 0,
+    "gridOffsetZ": 0,
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.36732575450588406,
+    "zoomFactor": 0.3925161175488242,
     "windowMask": false,
     "selectedLayer": ""
   },
@@ -30,10 +32,10 @@
           "name": "anggur"
         },
         {
-          "name": "jambu"
+          "name": "peach"
         },
         {
-          "name": "peach"
+          "name": "jambu"
         }
       ]
     }
@@ -107,17 +109,17 @@
     {
       "name": "maksimal_pisang",
       "type": "number",
-      "value": 6
+      "value": 3
     },
     {
       "name": "maksimal_anggur",
       "type": "number",
-      "value": 6
+      "value": 3
     },
     {
       "name": "maksimal_mangga",
       "type": "number",
-      "value": 6
+      "value": 3
     },
     {
       "name": "random_json",
@@ -195,7 +197,7 @@
       "customSize": false,
       "height": 0,
       "keepRatio": true,
-      "layer": "",
+      "layer": "Layer",
       "name": "opacity",
       "persistentUuid": "2a0cf432-71da-427b-9956-cd412687a444",
       "width": 0,
@@ -256,80 +258,16 @@
     },
     {
       "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "",
-      "name": "random_buah",
-      "persistentUuid": "c12a6188-6a56-48ae-a5cb-c44670ac5dc9",
-      "width": 0,
-      "x": 391,
-      "y": 333,
-      "zOrder": 13,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "",
-      "name": "anggur",
-      "persistentUuid": "e1fbed66-8588-4061-aa1a-b163bbe8227e",
-      "width": 0,
-      "x": 1104,
-      "y": 150,
-      "zOrder": 5,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "",
-      "name": "peach",
-      "persistentUuid": "7192fc0f-7519-4a8a-a8fc-1eca3a46cc70",
-      "width": 0,
-      "x": 1107,
-      "y": 292,
-      "zOrder": 6,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "",
-      "name": "jambu",
-      "persistentUuid": "1f94477a-de88-421d-b353-90cfe3265ad9",
-      "width": 0,
-      "x": 1109,
-      "y": 430,
-      "zOrder": 7,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
       "customSize": true,
       "depth": 1,
-      "height": 187,
+      "height": 193,
       "keepRatio": true,
       "layer": "",
       "name": "kotak_atas",
       "persistentUuid": "9e6c5eba-a5cd-40b2-aeac-20d8cf5874f1",
       "width": 1086,
       "x": 89,
-      "y": -182,
+      "y": -194,
       "zOrder": 20,
       "numberProperties": [],
       "stringProperties": [],
@@ -502,38 +440,6 @@
       "height": 0,
       "keepRatio": true,
       "layer": "suara",
-      "name": "sfx",
-      "persistentUuid": "df72e0ec-3679-478e-90f6-b4e5c04547fc",
-      "width": 0,
-      "x": 582,
-      "y": 381,
-      "zOrder": 31,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "suara",
-      "name": "bgm",
-      "persistentUuid": "f443a56e-8d66-41bc-a850-f73db6dfe079",
-      "width": 0,
-      "x": 596,
-      "y": 170,
-      "zOrder": 32,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "suara",
       "name": "kembali",
       "persistentUuid": "e6597746-1f0f-400c-ac6b-8c5b383b650b",
       "width": 0,
@@ -567,12 +473,28 @@
       "height": 0,
       "keepRatio": true,
       "layer": "",
+      "name": "level",
+      "persistentUuid": "bf877f85-f7cb-48ab-b3f1-72b62598e13e",
+      "width": 0,
+      "x": 72,
+      "y": 643,
+      "zOrder": 39,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
       "name": "koin_kecil",
-      "persistentUuid": "5d76fe9d-1a8e-4e42-beed-71dbad18c3bc",
+      "persistentUuid": "11399c17-c83f-42e4-b8f6-643d7b2c2d99",
       "width": 0,
       "x": 1159,
-      "y": 641,
-      "zOrder": 79,
+      "y": 643,
+      "zOrder": 40,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -584,10 +506,44 @@
       "keepRatio": true,
       "layer": "",
       "name": "teks_koin",
-      "persistentUuid": "a34e5036-4e39-4a79-a73a-b06c35c926d5",
+      "persistentUuid": "c0b5108f-132e-4ad7-8462-af6ec8185d81",
       "width": 0,
-      "x": 1000,
-      "y": 643,
+      "x": 1018,
+      "y": 641,
+      "zOrder": 41,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 200,
+      "height": 179,
+      "keepRatio": true,
+      "layer": "suara",
+      "name": "Music_Switch",
+      "persistentUuid": "463916eb-ef1c-4c49-8276-3e1a4bec90f8",
+      "width": 140,
+      "x": 582,
+      "y": 165,
+      "zOrder": 81,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 64,
+      "height": 163,
+      "keepRatio": true,
+      "layer": "suara",
+      "name": "Sound_Switch",
+      "persistentUuid": "f944599d-3c13-42db-adfb-65962a2c2d57",
+      "width": 144,
+      "x": 592,
+      "y": 374,
       "zOrder": 82,
       "numberProperties": [],
       "stringProperties": [],
@@ -599,12 +555,76 @@
       "height": 0,
       "keepRatio": true,
       "layer": "",
-      "name": "teks_level",
-      "persistentUuid": "09d0d2f1-af8b-4a0f-b196-f976c382963e",
+      "name": "timbangan_random",
+      "persistentUuid": "f17d05b3-73fd-4d82-a627-c4def708e224",
       "width": 0,
-      "x": 72,
-      "y": 643,
+      "x": 393,
+      "y": 333,
       "zOrder": 83,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "anggur",
+      "persistentUuid": "6aa7a885-a129-4390-a311-63377cf4a928",
+      "width": 0,
+      "x": 1109,
+      "y": 158,
+      "zOrder": 84,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "peach",
+      "persistentUuid": "901df01f-75a7-4620-b56a-14aab604b129",
+      "width": 0,
+      "x": 1105,
+      "y": 295,
+      "zOrder": 85,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "jambu",
+      "persistentUuid": "ac914892-7ae5-4568-95bf-b462823a6e6c",
+      "width": 0,
+      "x": 1111,
+      "y": 427,
+      "zOrder": 86,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": []
+    },
+    {
+      "angle": 0,
+      "customSize": false,
+      "height": 0,
+      "keepRatio": true,
+      "layer": "",
+      "name": "timbangan_random",
+      "persistentUuid": "169e0b1f-f71c-47e0-9546-c82044e60523",
+      "width": 0,
+      "x": 392,
+      "y": 333,
+      "zOrder": 88,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -622,7 +642,7 @@
       "behaviors": [],
       "animations": [
         {
-          "name": "default",
+          "name": "",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -678,7 +698,17 @@
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
-      "effects": [],
+      "effects": [
+        {
+          "effectType": "BlackAndWhite",
+          "name": "disable",
+          "doubleParameters": {
+            "opacity": 1
+          },
+          "stringParameters": {},
+          "booleanParameters": {}
+        }
+      ],
       "behaviors": [
         {
           "name": "ButtonFSM",
@@ -767,8 +797,24 @@
       "name": "reset",
       "type": "Sprite",
       "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
+      "variables": [
+        {
+          "name": "reset",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "BlackAndWhite",
+          "name": "disable",
+          "doubleParameters": {
+            "opacity": 1
+          },
+          "stringParameters": {},
+          "booleanParameters": {}
+        }
+      ],
       "behaviors": [
         {
           "name": "ButtonFSM",
@@ -942,6 +988,11 @@
           "name": "berat",
           "type": "number",
           "value": 0
+        },
+        {
+          "name": "id",
+          "type": "number",
+          "value": 1
         }
       ],
       "effects": [
@@ -1046,129 +1097,6 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "peach",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [
-        {
-          "name": "nominal",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "peach",
-          "type": "boolean",
-          "value": true
-        },
-        {
-          "name": "y",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "x",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "berat",
-          "type": "number",
-          "value": 0
-        }
-      ],
-      "effects": [
-        {
-          "effectType": "BlackAndWhite",
-          "name": "abu-abu",
-          "doubleParameters": {
-            "opacity": 1
-          },
-          "stringParameters": {},
-          "booleanParameters": {}
-        }
-      ],
-      "behaviors": [
-        {
-          "name": "Draggable",
-          "type": "DraggableBehavior::Draggable",
-          "checkCollisionMask": true
-        },
-        {
-          "isFolded": true,
-          "name": "Pathfinding",
-          "type": "PathfindingBehavior::PathfindingBehavior",
-          "acceleration": 400,
-          "allowDiagonals": true,
-          "angleOffset": 0,
-          "angularMaxSpeed": 180,
-          "cellHeight": 20,
-          "cellWidth": 20,
-          "extraBorder": 0,
-          "gridOffsetX": 0,
-          "gridOffsetY": 0,
-          "maxSpeed": 200,
-          "rotateObject": true,
-          "smoothingMaxCellGap": 1
-        },
-        {
-          "name": "Tween",
-          "type": "Tween::TweenBehavior"
-        }
-      ],
-      "animations": [
-        {
-          "name": "default",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Group (99).png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 79,
-                        "y": 0
-                      },
-                      {
-                        "x": 79,
-                        "y": 93
-                      },
-                      {
-                        "x": 0,
-                        "y": 93
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
       "name": "jambu",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -1201,7 +1129,7 @@
         {
           "name": "id",
           "type": "number",
-          "value": 0
+          "value": 1
         }
       ],
       "effects": [
@@ -1222,6 +1150,7 @@
           "checkCollisionMask": true
         },
         {
+          "isFolded": true,
           "name": "Pathfinding",
           "type": "PathfindingBehavior::PathfindingBehavior",
           "acceleration": 400,
@@ -1283,6 +1212,133 @@
                       {
                         "x": 1,
                         "y": 97
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "peach",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "nominal",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "peach",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "name": "y",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "x",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "berat",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "id",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [
+        {
+          "effectType": "BlackAndWhite",
+          "name": "abu-abu",
+          "doubleParameters": {
+            "opacity": 1
+          },
+          "stringParameters": {},
+          "booleanParameters": {}
+        }
+      ],
+      "behaviors": [
+        {
+          "name": "Draggable",
+          "type": "DraggableBehavior::Draggable",
+          "checkCollisionMask": true
+        },
+        {
+          "name": "Pathfinding",
+          "type": "PathfindingBehavior::PathfindingBehavior",
+          "acceleration": 400,
+          "allowDiagonals": true,
+          "angleOffset": 0,
+          "angularMaxSpeed": 180,
+          "cellHeight": 20,
+          "cellWidth": 20,
+          "extraBorder": 0,
+          "gridOffsetX": 0,
+          "gridOffsetY": 0,
+          "maxSpeed": 200,
+          "rotateObject": true,
+          "smoothingMaxCellGap": 1
+        },
+        {
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
+        }
+      ],
+      "animations": [
+        {
+          "name": "default",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Group (99).png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 79,
+                        "y": 0
+                      },
+                      {
+                        "x": 79,
+                        "y": 93
+                      },
+                      {
+                        "x": 0,
+                        "y": 93
                       }
                     ]
                   ]
@@ -1636,7 +1692,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "random_buah",
+      "name": "timbangan_random",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [
@@ -1655,7 +1711,7 @@
       ],
       "animations": [
         {
-          "name": "",
+          "name": "default",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -1703,6 +1759,195 @@
           ]
         }
       ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "kotak_merah",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Group (88).png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 1,
+                        "y": 0
+                      },
+                      {
+                        "x": 47,
+                        "y": 0
+                      },
+                      {
+                        "x": 47,
+                        "y": 40
+                      },
+                      {
+                        "x": 1,
+                        "y": 40
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "angka_pisang",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "3",
+      "font": "Sprintura Demo.otf",
+      "textAlignment": "left",
+      "characterSize": 30,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "3",
+        "font": "Sprintura Demo.otf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 30,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "angka_mangga",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "3",
+      "font": "Sprintura Demo.otf",
+      "textAlignment": "left",
+      "characterSize": 30,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "3",
+        "font": "Sprintura Demo.otf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 30,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "angka_anggur",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "3",
+      "font": "Sprintura Demo.otf",
+      "textAlignment": "left",
+      "characterSize": 30,
+      "color": {
+        "b": 255,
+        "g": 255,
+        "r": 255
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "3",
+        "font": "Sprintura Demo.otf",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 30,
+        "lineHeight": 0,
+        "color": "255;255;255"
+      }
     },
     {
       "adaptCollisionMaskAutomatically": true,
@@ -2015,7 +2260,7 @@
       ],
       "animations": [
         {
-          "name": "",
+          "name": "default",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -2938,7 +3183,7 @@
       "assetStoreId": "",
       "bold": false,
       "italic": false,
-      "name": "teks_koin",
+      "name": "level",
       "smoothed": true,
       "type": "TextObject::Text",
       "underlined": false,
@@ -2950,7 +3195,7 @@
           "type": "Tween::TweenBehavior"
         }
       ],
-      "string": "X 10",
+      "string": "LEVEL 9-10",
       "font": "Sprintura Demo.otf",
       "textAlignment": "left",
       "characterSize": 60,
@@ -2973,7 +3218,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "X 10",
+        "text": "LEVEL 9-10",
         "font": "Sprintura Demo.otf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -2986,7 +3231,7 @@
       "assetStoreId": "",
       "bold": false,
       "italic": false,
-      "name": "teks_level",
+      "name": "teks_koin",
       "smoothed": true,
       "type": "TextObject::Text",
       "underlined": false,
@@ -2998,7 +3243,7 @@
           "type": "Tween::TweenBehavior"
         }
       ],
-      "string": "level 10-",
+      "string": "X 9",
       "font": "Sprintura Demo.otf",
       "textAlignment": "left",
       "characterSize": 60,
@@ -3021,7 +3266,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "level 10-",
+        "text": "X 9",
         "font": "Sprintura Demo.otf",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -3084,7 +3329,7 @@
             "objectName": "gantungannya"
           },
           {
-            "objectName": "random_buah"
+            "objectName": "timbangan_random"
           },
           {
             "objectName": "timbangan_atas"
@@ -3095,10 +3340,10 @@
         "folderName": "buah",
         "children": [
           {
-            "objectName": "peach"
+            "objectName": "jambu"
           },
           {
-            "objectName": "jambu"
+            "objectName": "peach"
           },
           {
             "objectName": "anggur"
@@ -3109,6 +3354,12 @@
         "folderName": "teks",
         "children": [
           {
+            "objectName": "angka_anggur"
+          },
+          {
+            "objectName": "angka_mangga"
+          },
+          {
             "objectName": "isinya"
           },
           {
@@ -3118,10 +3369,13 @@
             "objectName": "teks"
           },
           {
+            "objectName": "level"
+          },
+          {
             "objectName": "teks_koin"
           },
           {
-            "objectName": "teks_level"
+            "objectName": "angka_pisang"
           }
         ]
       },
@@ -3144,6 +3398,9 @@
       },
       {
         "objectName": "hard"
+      },
+      {
+        "objectName": "kotak_merah"
       },
       {
         "objectName": "lemari"
@@ -3175,6 +3432,7 @@
       "target": "bgm"
     },
     {
+      "folded": true,
       "type": "BuiltinCommonInstructions::Standard",
       "conditions": [
         {
@@ -3194,6 +3452,15 @@
           "parameters": [
             "",
             "\"kooin\""
+          ]
+        },
+        {
+          "type": {
+            "value": "ShowLayer"
+          },
+          "parameters": [
+            "",
+            "\"Layer\""
           ]
         },
         {
@@ -3350,7 +3617,7 @@
             "value": "ActivateBehavior"
           },
           "parameters": [
-            "peach",
+            "jambu",
             "Draggable",
             ""
           ]
@@ -3360,7 +3627,7 @@
             "value": "ActivateBehavior"
           },
           "parameters": [
-            "jambu",
+            "peach",
             "Draggable",
             ""
           ]
@@ -3451,7 +3718,7 @@
             "value": "EffectCapability::EffectBehavior::EnableEffect"
           },
           "parameters": [
-            "peach",
+            "jambu",
             "Effect",
             "\"abu-abu\"",
             ""
@@ -3462,7 +3729,7 @@
             "value": "EffectCapability::EffectBehavior::EnableEffect"
           },
           "parameters": [
-            "jambu",
+            "peach",
             "Effect",
             "\"abu-abu\"",
             ""
@@ -3495,28 +3762,6 @@
             "value": "SetNumberObjectVariable"
           },
           "parameters": [
-            "peach",
-            "y",
-            "=",
-            "peach.Y()"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberObjectVariable"
-          },
-          "parameters": [
-            "peach",
-            "x",
-            "=",
-            "peach.X()"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetNumberObjectVariable"
-          },
-          "parameters": [
             "jambu",
             "y",
             "=",
@@ -3539,10 +3784,32 @@
             "value": "SetNumberObjectVariable"
           },
           "parameters": [
-            "random_buah",
+            "peach",
             "y",
             "=",
-            "random_buah.Y()"
+            "peach.Y()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberObjectVariable"
+          },
+          "parameters": [
+            "peach",
+            "x",
+            "=",
+            "peach.X()"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberObjectVariable"
+          },
+          "parameters": [
+            "timbangan_random",
+            "y",
+            "=",
+            "timbangan_random.Y()"
           ]
         },
         {
@@ -3573,6 +3840,16 @@
           },
           "parameters": [
             "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "ActivateBehavior"
+          },
+          "parameters": [
+            "isinya",
+            "AutoTyping",
+            "yes"
           ]
         }
       ],
@@ -3693,16 +3970,6 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "isinya",
-                "AutoTyping",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
                 "pengaturan",
                 "ButtonFSM",
                 "yes"
@@ -3753,7 +4020,7 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "peach",
+                "jambu",
                 "Draggable",
                 "yes"
               ]
@@ -3763,7 +4030,7 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "jambu",
+                "peach",
                 "Draggable",
                 "yes"
               ]
@@ -3823,503 +4090,12 @@
       ]
     },
     {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "MouseButtonFromTextReleased"
-          },
-          "parameters": [
-            "",
-            "\"Left\""
-          ]
-        },
-        {
-          "type": {
-            "value": "BooleanVariable"
-          },
-          "parameters": [
-            "teksssssssssssss",
-            "=",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "BuiltinCommonInstructions::Once"
-          },
-          "parameters": []
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-          },
-          "parameters": [
-            "isinya",
-            "Text",
-            "=",
-            "\"Ada lebih banyak jenis benda dan hubungannya lebih rumit. Pemain harus menggunakan logika berantai. Contoh:\n1 nanas = 2 apel\n1 apel = 3 jeruk\""
-          ]
-        },
-        {
-          "type": {
-            "value": "ActivateBehavior"
-          },
-          "parameters": [
-            "isinya",
-            "AutoTyping",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "Wait"
-          },
-          "parameters": [
-            "0.1"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetBooleanVariable"
-          },
-          "parameters": [
-            "teksssssssssssss",
-            "True",
-            ""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "BooleanVariable"
-          },
-          "parameters": [
-            "teksssssssssssss",
-            "True",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "MouseButtonFromTextReleased"
-          },
-          "parameters": [
-            "",
-            "\"Left\""
-          ]
-        },
-        {
-          "type": {
-            "value": "BuiltinCommonInstructions::Once"
-          },
-          "parameters": []
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Cache"
-          },
-          "parameters": [
-            "isinya"
-          ]
-        },
-        {
-          "type": {
-            "value": "Montre"
-          },
-          "parameters": [
-            "teks_kedua",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "ActivateBehavior"
-          },
-          "parameters": [
-            "teks_kedua",
-            "AutoTyping",
-            "yes"
-          ]
-        },
-        {
-          "type": {
-            "value": "Wait"
-          },
-          "parameters": [
-            "0.1"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetBooleanVariable"
-          },
-          "parameters": [
-            "teks_kedua2",
-            "True",
-            ""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "BooleanVariable"
-          },
-          "parameters": [
-            "teks_kedua2",
-            "True",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "MouseButtonFromTextReleased"
-          },
-          "parameters": [
-            "",
-            "\"Left\""
-          ]
-        },
-        {
-          "type": {
-            "value": "BuiltinCommonInstructions::Once"
-          },
-          "parameters": []
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-          },
-          "parameters": [
-            "teks_kedua",
-            "Text",
-            "=",
-            "\"Di timbangan kiri ada 1 buah mangga, 1 buah lemon, dan 2 buah anggur. Apa yang harus diletakkan di timbangan kanan agar seimbang?\""
-          ]
-        },
-        {
-          "type": {
-            "value": "ActivateBehavior"
-          },
-          "parameters": [
-            "teks_kedua",
-            "AutoTyping",
-            "no"
-          ]
-        },
-        {
-          "type": {
-            "value": "Wait"
-          },
-          "parameters": [
-            "0.1"
-          ]
-        },
-        {
-          "type": {
-            "value": "SetBooleanVariable"
-          },
-          "parameters": [
-            "stop_teks",
-            "True",
-            ""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "BooleanVariable"
-          },
-          "parameters": [
-            "stop_teks",
-            "True",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "MouseButtonFromTextReleased"
-          },
-          "parameters": [
-            "",
-            "\"Left\""
-          ]
-        },
-        {
-          "type": {
-            "value": "BuiltinCommonInstructions::Once"
-          },
-          "parameters": []
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
-          },
-          "parameters": [
-            "kotak_atas",
-            "Tween",
-            "\"ntahlah\"",
-            "-194",
-            "\"linear\"",
-            "0.8",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
-          },
-          "parameters": [
-            "teks",
-            "Tween",
-            "\"ntahlah\"",
-            "-172",
-            "\"linear\"",
-            "0.8",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
-          },
-          "parameters": [
-            "isinya",
-            "Tween",
-            "\"ntahlah\"",
-            "-128",
-            "\"linear\"",
-            "0.8",
-            ""
-          ]
-        },
-        {
-          "type": {
-            "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
-          },
-          "parameters": [
-            "teks_kedua",
-            "Tween",
-            "\"selesai\"",
-            "-128",
-            "\"linear\"",
-            "0.8",
-            ""
-          ]
-        }
-      ]
-    },
-    {
-      "type": "BuiltinCommonInstructions::Standard",
-      "conditions": [
-        {
-          "type": {
-            "value": "Tween::HasFinished"
-          },
-          "parameters": [
-            "teks_kedua",
-            "Tween",
-            "\"selesai\""
-          ]
-        },
-        {
-          "type": {
-            "value": "BuiltinCommonInstructions::Once"
-          },
-          "parameters": []
-        }
-      ],
-      "actions": [
-        {
-          "type": {
-            "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
-          },
-          "parameters": [
-            "hard",
-            "Tween",
-            "\"hidup\"",
-            "311",
-            "\"easeInCubic\"",
-            "0.8",
-            ""
-          ]
-        }
-      ],
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "BooleanVariable"
-              },
-              "parameters": [
-                "settings.SFX",
-                "True",
-                ""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "PlaySoundCanal"
-              },
-              "parameters": [
-                "",
-                "Hard.wav",
-                "3",
-                "",
-                "100",
-                "1"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [],
-          "actions": [
-            {
-              "type": {
-                "value": "Wait"
-              },
-              "parameters": [
-                "1.5"
-              ]
-            },
-            {
-              "type": {
-                "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
-              },
-              "parameters": [
-                "hard",
-                "Tween",
-                "\"hidup\"",
-                "750",
-                "\"easeOutCubic\"",
-                "0.5",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "Wait"
-              },
-              "parameters": [
-                "0.5"
-              ]
-            },
-            {
-              "type": {
-                "value": "Delete"
-              },
-              "parameters": [
-                "hard",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "peach",
-                "Draggable",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "jambu",
-                "Draggable",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "anggur",
-                "Draggable",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "pengaturan",
-                "ButtonScaleTween",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "reset",
-                "ButtonScaleTween",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "reset",
-                "ButtonFSM",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "pengaturan",
-                "ButtonFSM",
-                "yes"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "colorB": 228,
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
       "folded": true,
-      "name": "Peach",
+      "name": "Teks",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
       "events": [
@@ -4328,38 +4104,46 @@
           "conditions": [
             {
               "type": {
-                "value": "DraggableBehavior::Dragged"
+                "value": "EffectCapability::EffectBehavior::IsEffectEnabled"
               },
               "parameters": [
-                "peach",
-                "Draggable"
+                "reset",
+                "Effect",
+                "\"disable\""
               ]
-            }
-          ],
-          "actions": [
+            },
             {
               "type": {
-                "value": "ChangePlan"
+                "value": "EffectCapability::EffectBehavior::IsEffectEnabled"
               },
               "parameters": [
-                "peach",
-                "=",
-                "100"
+                "pengaturan",
+                "Effect",
+                "\"disable\""
               ]
             }
           ],
+          "actions": [],
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanObjectVariable"
+                    "value": "MouseButtonFromTextReleased"
                   },
                   "parameters": [
-                    "peach",
-                    "peach",
-                    "True",
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "teksssssssssssss",
+                    "=",
                     ""
                   ]
                 },
@@ -4373,172 +4157,41 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetBooleanObjectVariable"
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
-                    "peach",
-                    "peach",
-                    "False",
-                    ""
-                  ]
-                }
-              ],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "SceneInstancesCount"
-                      },
-                      "parameters": [
-                        "",
-                        "peach",
-                        "<",
-                        "7"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "peach",
-                        "peach.x",
-                        "peach.y",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "peach",
-                        "y",
-                        "=",
-                        "peach.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "peach",
-                        "x",
-                        "=",
-                        "peach.X()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "EffectCapability::EffectBehavior::EnableEffect"
-                      },
-                      "parameters": [
-                        "peach",
-                        "Effect",
-                        "\"abu-abu\"",
-                        ""
-                      ]
-                    }
+                    "isinya",
+                    "Text",
+                    "=",
+                    "\"Ada lebih banyak jenis benda dan hubungannya lebih rumit. Pemain harus menggunakan logika berantai. Contoh:\n1 nanas = 2 apel\n1 apel = 3 jeruk\""
                   ]
                 },
                 {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "SceneInstancesCount"
-                      },
-                      "parameters": [
-                        "",
-                        "peach",
-                        "=",
-                        "7"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "peach",
-                        "peach.x",
-                        "peach.y",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "peach",
-                        "y",
-                        "=",
-                        "peach.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "peach",
-                        "x",
-                        "=",
-                        "peach.X()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetBooleanObjectVariable"
-                      },
-                      "parameters": [
-                        "peach",
-                        "peach",
-                        "False",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "EffectCapability::EffectBehavior::EnableEffect"
-                      },
-                      "parameters": [
-                        "peach",
-                        "Effect",
-                        "\"abu-abu\"",
-                        "yes"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ActivateBehavior"
-                      },
-                      "parameters": [
-                        "peach",
-                        "Draggable",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ChangePlan"
-                      },
-                      "parameters": [
-                        "peach",
-                        "=",
-                        "7"
-                      ]
-                    }
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "isinya",
+                    "AutoTyping",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "teksssssssssssss",
+                    "True",
+                    ""
                   ]
                 }
               ]
@@ -4551,27 +4204,1069 @@
                     "value": "BooleanVariable"
                   },
                   "parameters": [
-                    "settings.SFX",
+                    "teksssssssssssss",
                     "True",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Cache"
+                  },
+                  "parameters": [
+                    "isinya"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Montre"
+                  },
+                  "parameters": [
+                    "teks_kedua",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "teks_kedua",
+                    "AutoTyping",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "teks_kedua2",
+                    "True",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "teks_kedua2",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "teks_kedua",
+                    "Text",
+                    "=",
+                    "\" Di timbangan kiri ada 1 buah nanas,1 buah pisang, dan 2 buah apel Apa yang harus diletakkan di timbangan kanan agar seimbang?\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "teks_kedua",
+                    "AutoTyping",
+                    "no"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "stop_teks",
+                    "True",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "stop_teks",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+                  },
+                  "parameters": [
+                    "kotak_atas",
+                    "Tween",
+                    "\"ntahlah\"",
+                    "-194",
+                    "\"linear\"",
+                    "0.8",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+                  },
+                  "parameters": [
+                    "teks",
+                    "Tween",
+                    "\"ntahlah\"",
+                    "-172",
+                    "\"linear\"",
+                    "0.8",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+                  },
+                  "parameters": [
+                    "isinya",
+                    "Tween",
+                    "\"ntahlah\"",
+                    "-128",
+                    "\"linear\"",
+                    "0.8",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+                  },
+                  "parameters": [
+                    "teks_kedua",
+                    "Tween",
+                    "\"selesai\"",
+                    "-128",
+                    "\"linear\"",
+                    "0.8",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Tween::HasFinished"
+                  },
+                  "parameters": [
+                    "teks_kedua",
+                    "Tween",
+                    "\"selesai\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+                  },
+                  "parameters": [
+                    "hard",
+                    "Tween",
+                    "\"hidup\"",
+                    "311",
+                    "\"easeInCubic\"",
+                    "0.8",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "1.5"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "settings.SFX",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Easy.wav",
+                        "3",
+                        "",
+                        "100",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
+                      },
+                      "parameters": [
+                        "hard",
+                        "Tween",
+                        "\"hidup\"",
+                        "750",
+                        "\"easeOutCubic\"",
+                        "0.5",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Wait"
+                      },
+                      "parameters": [
+                        "0.5"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "Delete"
+                      },
+                      "parameters": [
+                        "hard",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "Draggable",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "peach",
+                        "Draggable",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "Draggable",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "pengaturan",
+                        "ButtonScaleTween",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "reset",
+                        "ButtonScaleTween",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "reset",
+                        "ButtonFSM",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "pengaturan",
+                        "ButtonFSM",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "reset",
+                        "Effect",
+                        "\"disable\"",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "pengaturan",
+                        "Effect",
+                        "\"disable\"",
+                        ""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "folded": true,
+      "name": "Reset",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BooleanObjectVariable"
+              },
+              "parameters": [
+                "reset",
+                "reset",
+                "True",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetBooleanObjectVariable"
+              },
+              "parameters": [
+                "reset",
+                "reset",
+                "False",
+                ""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "colorB": 228,
+              "colorG": 176,
+              "colorR": 74,
+              "creationTime": 0,
+              "name": "Mangga",
+              "source": "",
+              "type": "BuiltinCommonInstructions::Group",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "Effect",
+                        "\"abu-abu\"",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "Draggable",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "jambu",
+                        "True",
+                        "SceneInstancesCount(jambu)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "id",
+                        "=",
+                        "SceneInstancesCount(jambu)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "angka_mangga",
+                        "Text",
+                        "=",
+                        "maksimal_mangga"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            },
+            {
+              "colorB": 228,
+              "colorG": 176,
+              "colorR": 74,
+              "creationTime": 0,
+              "name": "Pisang",
+              "source": "",
+              "type": "BuiltinCommonInstructions::Group",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "Effect",
+                        "\"abu-abu\"",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "Draggable",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "anggur",
+                        "True",
+                        "SceneInstancesCount(jambu)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "id",
+                        "=",
+                        "SceneInstancesCount(anggur)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "angka_pisang",
+                        "Text",
+                        "=",
+                        "maksimal_pisang"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            },
+            {
+              "colorB": 228,
+              "colorG": 176,
+              "colorR": 74,
+              "creationTime": 0,
+              "name": "Anggur",
+              "source": "",
+              "type": "BuiltinCommonInstructions::Group",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "peach",
+                        "Effect",
+                        "\"abu-abu\"",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "peach",
+                        "Draggable",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "peach",
+                        "peach",
+                        "True",
+                        "SceneInstancesCount(jambu)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "peach",
+                        "id",
+                        "=",
+                        "SceneInstancesCount(peach)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "angka_anggur",
+                        "Text",
+                        "=",
+                        "maksimal_anggur"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": []
+            }
+          ]
+        }
+      ],
+      "parameters": []
+    },
+    {
+      "colorB": 228,
+      "colorG": 176,
+      "colorR": 74,
+      "creationTime": 0,
+      "folded": true,
+      "name": "Jambu",
+      "source": "",
+      "type": "BuiltinCommonInstructions::Group",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [],
+          "events": [
+            {
+              "folded": true,
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "jambu",
+                    "Draggable"
                   ]
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "PlaySoundCanal"
+                    "value": "ChangePlan"
                   },
                   "parameters": [
-                    "",
-                    "Ambil or Click Buah.wav",
-                    "3",
-                    "",
-                    "100",
-                    "1"
+                    "jambu",
+                    "=",
+                    "100"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "jambu",
+                        "True",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "jambu",
+                        "False",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "x",
+                        "=",
+                        "jambu.x"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "y",
+                        "=",
+                        "jambu.y"
+                      ]
+                    }
+                  ],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [
+                        {
+                          "type": {
+                            "value": "SceneInstancesCount"
+                          },
+                          "parameters": [
+                            "",
+                            "jambu",
+                            "=",
+                            "4"
+                          ]
+                        }
+                      ],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "Create"
+                          },
+                          "parameters": [
+                            "",
+                            "jambu",
+                            "jambu.x",
+                            "jambu.y",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "jambu",
+                            "y",
+                            "=",
+                            "jambu.Y()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetNumberObjectVariable"
+                          },
+                          "parameters": [
+                            "jambu",
+                            "x",
+                            "=",
+                            "jambu.X()"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "SetBooleanObjectVariable"
+                          },
+                          "parameters": [
+                            "jambu",
+                            "jambu",
+                            "False",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "EffectCapability::EffectBehavior::EnableEffect"
+                          },
+                          "parameters": [
+                            "angka_mangga",
+                            "Effect",
+                            "\"abu-abu\"",
+                            "yes"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ActivateBehavior"
+                          },
+                          "parameters": [
+                            "jambu",
+                            "Draggable",
+                            ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "ChangePlan"
+                          },
+                          "parameters": [
+                            "jambu",
+                            "=",
+                            "7"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "settings.SFX",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Ambil or Click Buah.wav",
+                        "3",
+                        "",
+                        "100",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "x",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "y",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "jambu",
+                        "<",
+                        "7"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "jambu",
+                        "x",
+                        "y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "y",
+                        "=",
+                        "jambu.Y()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "x",
+                        "=",
+                        "jambu.X()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "id",
+                        "=",
+                        "SceneInstancesCount(jambu)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "Effect",
+                        "\"abu-abu\"",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "x",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "y",
+                        "=",
+                        "0"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "variables": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 0
             }
           ]
         },
@@ -4583,7 +5278,7 @@
                 "value": "DraggableBehavior::Dropped"
               },
               "parameters": [
-                "peach",
+                "jambu",
                 "Draggable"
               ]
             }
@@ -4594,7 +5289,7 @@
                 "value": "ChangePlan"
               },
               "parameters": [
-                "peach",
+                "jambu",
                 "=",
                 "50"
               ]
@@ -4610,7 +5305,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "peach",
+                    "jambu",
                     "gantungannya",
                     "",
                     "",
@@ -4630,7 +5325,7 @@
                     "value": "Delete"
                   },
                   "parameters": [
-                    "peach",
+                    "jambu",
                     ""
                   ]
                 }
@@ -4644,7 +5339,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "peach",
+                    "jambu",
                     "gantungannya",
                     "",
                     "",
@@ -4658,9 +5353,9 @@
                     "value": "MettreX"
                   },
                   "parameters": [
-                    "peach",
+                    "jambu",
                     "=",
-                    "gantungannya.X()+42"
+                    "gantungannya.X()+36"
                   ]
                 },
                 {
@@ -4668,9 +5363,9 @@
                     "value": "MettreY"
                   },
                   "parameters": [
-                    "peach",
+                    "jambu",
                     "=",
-                    "gantungannya.Y()+128"
+                    "gantungannya.Y()+123"
                   ]
                 },
                 {
@@ -4688,14 +5383,104 @@
                     "value": "SetNumberObjectVariable"
                   },
                   "parameters": [
-                    "peach",
+                    "jambu",
                     "berat",
                     "=",
-                    "1"
+                    "2.5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "angka_mangga",
+                    "Text",
+                    "=",
+                    "maksimal_mangga - jambu.nominal"
                   ]
                 }
               ],
               "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "PickedInstancesCount(jambu)",
+                        "=",
+                        "6"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AjoutObjConcern"
+                      },
+                      "parameters": [
+                        "",
+                        "jambu"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "id",
+                        "=",
+                        "7"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "Effect",
+                        "\"abu-abu\"",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "Draggable",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "jambu",
+                        "False",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "jambu",
+                        "=",
+                        "7"
+                      ]
+                    }
+                  ]
+                },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
@@ -4738,7 +5523,7 @@
                 "value": "CollisionNP"
               },
               "parameters": [
-                "peach",
+                "jambu",
                 "gantungannya",
                 "",
                 "",
@@ -4752,7 +5537,7 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "peach",
+                "jambu",
                 "Draggable",
                 ""
               ]
@@ -4762,10 +5547,10 @@
                 "value": "SetNumberObjectVariable"
               },
               "parameters": [
-                "peach",
+                "jambu",
                 "nominal",
                 "=",
-                "PickedInstancesCount(peach)"
+                "PickedInstancesCount(jambu)"
               ]
             }
           ]
@@ -4785,42 +5570,143 @@
       "events": [
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "DraggableBehavior::Dragged"
-              },
-              "parameters": [
-                "anggur",
-                "Draggable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "ChangePlan"
-              },
-              "parameters": [
-                "anggur",
-                "=",
-                "100"
-              ]
-            }
-          ],
+          "conditions": [],
+          "actions": [],
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanObjectVariable"
+                    "value": "DraggableBehavior::Dragged"
                   },
                   "parameters": [
                     "anggur",
+                    "Draggable"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangePlan"
+                  },
+                  "parameters": [
                     "anggur",
-                    "True",
-                    ""
+                    "=",
+                    "100"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "anggur",
+                        "True",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "anggur",
+                        "False",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "x",
+                        "=",
+                        "anggur.x"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "y",
+                        "=",
+                        "anggur.y"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "settings.SFX",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Ambil or Click Buah.wav",
+                        "3",
+                        "",
+                        "100",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "x",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "y",
+                    ">",
+                    "0"
                   ]
                 },
                 {
@@ -4830,19 +5716,7 @@
                   "parameters": []
                 }
               ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanObjectVariable"
-                  },
-                  "parameters": [
-                    "anggur",
-                    "anggur",
-                    "False",
-                    ""
-                  ]
-                }
-              ],
+              "actions": [],
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -4867,8 +5741,8 @@
                       "parameters": [
                         "",
                         "anggur",
-                        "anggur.x",
-                        "anggur.y",
+                        "x",
+                        "y",
                         ""
                       ]
                     },
@@ -4896,6 +5770,17 @@
                     },
                     {
                       "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "id",
+                        "=",
+                        "SceneInstancesCount(anggur)"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "EffectCapability::EffectBehavior::EnableEffect"
                       },
                       "parameters": [
@@ -4904,134 +5789,42 @@
                         "\"abu-abu\"",
                         ""
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "SceneInstancesCount"
-                      },
-                      "parameters": [
-                        "",
-                        "anggur",
-                        "=",
-                        "7"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "anggur",
-                        "anggur.x",
-                        "anggur.y",
-                        ""
-                      ]
                     },
                     {
                       "type": {
-                        "value": "SetNumberObjectVariable"
+                        "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "anggur",
-                        "y",
-                        "=",
-                        "anggur.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "anggur",
                         "x",
                         "=",
-                        "anggur.X()"
+                        "0"
                       ]
                     },
                     {
                       "type": {
-                        "value": "SetBooleanObjectVariable"
+                        "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "anggur",
-                        "anggur",
-                        "False",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "EffectCapability::EffectBehavior::EnableEffect"
-                      },
-                      "parameters": [
-                        "anggur",
-                        "Effect",
-                        "\"abu-abu\"",
-                        "yes"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ActivateBehavior"
-                      },
-                      "parameters": [
-                        "anggur",
-                        "Draggable",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ChangePlan"
-                      },
-                      "parameters": [
-                        "anggur",
+                        "y",
                         "=",
-                        "7"
+                        "0"
                       ]
                     }
                   ]
                 }
               ]
+            }
+          ],
+          "variables": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 0
             },
             {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "settings.SFX",
-                    "True",
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "PlaySoundCanal"
-                  },
-                  "parameters": [
-                    "",
-                    "Ambil or Click Buah.wav",
-                    "3",
-                    "",
-                    "100",
-                    "1"
-                  ]
-                }
-              ]
+              "name": "y",
+              "type": "number",
+              "value": 0
             }
           ]
         },
@@ -5120,7 +5913,7 @@
                   "parameters": [
                     "anggur",
                     "=",
-                    "gantungannya.X()+40"
+                    "gantungannya.X()+30"
                   ]
                 },
                 {
@@ -5130,7 +5923,7 @@
                   "parameters": [
                     "anggur",
                     "=",
-                    "gantungannya.Y()+129"
+                    "gantungannya.Y()+124"
                   ]
                 },
                 {
@@ -5153,9 +5946,99 @@
                     "=",
                     "1"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "angka_pisang",
+                    "Text",
+                    "=",
+                    "maksimal_pisang - anggur.nominal"
+                  ]
                 }
               ],
               "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "PickedInstancesCount(anggur)",
+                        "=",
+                        "6"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AjoutObjConcern"
+                      },
+                      "parameters": [
+                        "",
+                        "anggur"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "id",
+                        "=",
+                        "7"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "Effect",
+                        "\"abu-abu\"",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "Draggable",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "anggur",
+                        "False",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "anggur",
+                        "=",
+                        "7"
+                      ]
+                    }
+                  ]
+                },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
@@ -5239,67 +6122,37 @@
       "colorR": 74,
       "creationTime": 0,
       "folded": true,
-      "name": "Jambu",
+      "name": "Peach",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
       "events": [
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "DraggableBehavior::Dragged"
-              },
-              "parameters": [
-                "jambu",
-                "Draggable"
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "ChangePlan"
-              },
-              "parameters": [
-                "jambu",
-                "=",
-                "100"
-              ]
-            }
-          ],
+          "conditions": [],
+          "actions": [],
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanObjectVariable"
+                    "value": "DraggableBehavior::Dragged"
                   },
                   "parameters": [
-                    "jambu",
-                    "jambu",
-                    "True",
-                    ""
+                    "peach",
+                    "Draggable"
                   ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
                 }
               ],
               "actions": [
                 {
                   "type": {
-                    "value": "SetBooleanObjectVariable"
+                    "value": "ChangePlan"
                   },
                   "parameters": [
-                    "jambu",
-                    "jambu",
-                    "False",
-                    ""
+                    "peach",
+                    "=",
+                    "100"
                   ]
                 }
               ],
@@ -5309,91 +6162,52 @@
                   "conditions": [
                     {
                       "type": {
-                        "value": "SceneInstancesCount"
+                        "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "",
-                        "jambu",
-                        "=",
-                        "7"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "jambu",
-                        "jambu.x",
-                        "jambu.y",
+                        "peach",
+                        "peach",
+                        "True",
                         ""
                       ]
                     },
                     {
                       "type": {
-                        "value": "SetNumberObjectVariable"
+                        "value": "BuiltinCommonInstructions::Once"
                       },
-                      "parameters": [
-                        "jambu",
-                        "y",
-                        "=",
-                        "jambu.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "jambu",
-                        "x",
-                        "=",
-                        "jambu.X()"
-                      ]
-                    },
+                      "parameters": []
+                    }
+                  ],
+                  "actions": [
                     {
                       "type": {
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "jambu",
-                        "jambu",
+                        "peach",
+                        "peach",
                         "False",
                         ""
                       ]
                     },
                     {
                       "type": {
-                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                        "value": "SetNumberVariable"
                       },
                       "parameters": [
-                        "jambu",
-                        "Effect",
-                        "\"abu-abu\"",
-                        "yes"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ActivateBehavior"
-                      },
-                      "parameters": [
-                        "jambu",
-                        "Draggable",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ChangePlan"
-                      },
-                      "parameters": [
-                        "jambu",
+                        "x",
                         "=",
-                        "7"
+                        "peach.x"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "y",
+                        "=",
+                        "peach.y"
                       ]
                     }
                   ]
@@ -5403,60 +6217,27 @@
                   "conditions": [
                     {
                       "type": {
-                        "value": "SceneInstancesCount"
+                        "value": "BooleanVariable"
                       },
                       "parameters": [
-                        "",
-                        "jambu",
-                        "<",
-                        "7"
+                        "settings.SFX",
+                        "True",
+                        ""
                       ]
                     }
                   ],
                   "actions": [
                     {
                       "type": {
-                        "value": "Create"
+                        "value": "PlaySoundCanal"
                       },
                       "parameters": [
                         "",
-                        "jambu",
-                        "jambu.x",
-                        "jambu.y",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "jambu",
-                        "y",
-                        "=",
-                        "jambu.Y()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberObjectVariable"
-                      },
-                      "parameters": [
-                        "jambu",
-                        "x",
-                        "=",
-                        "jambu.X()"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "EffectCapability::EffectBehavior::EnableEffect"
-                      },
-                      "parameters": [
-                        "jambu",
-                        "Effect",
-                        "\"abu-abu\"",
-                        ""
+                        "Ambil or Click Buah.wav",
+                        "3",
+                        "",
+                        "100",
+                        "1"
                       ]
                     }
                   ]
@@ -5468,30 +6249,140 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanVariable"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "settings.SFX",
-                    "True",
-                    ""
+                    "x",
+                    ">",
+                    "0"
                   ]
-                }
-              ],
-              "actions": [
+                },
                 {
                   "type": {
-                    "value": "PlaySoundCanal"
+                    "value": "NumberVariable"
                   },
                   "parameters": [
-                    "",
-                    "Ambil or Click Buah.wav",
-                    "3",
-                    "",
-                    "100",
-                    "1"
+                    "y",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "peach",
+                        "<",
+                        "6"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "peach",
+                        "x",
+                        "y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "peach",
+                        "y",
+                        "=",
+                        "peach.Y()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "peach",
+                        "x",
+                        "=",
+                        "peach.X()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberObjectVariable"
+                      },
+                      "parameters": [
+                        "peach",
+                        "id",
+                        "=",
+                        "SceneInstancesCount(peach)"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "peach",
+                        "Effect",
+                        "\"abu-abu\"",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "x",
+                        "=",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "y",
+                        "=",
+                        "0"
+                      ]
+                    }
                   ]
                 }
               ]
+            }
+          ],
+          "variables": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 0
             }
           ]
         },
@@ -5503,7 +6394,7 @@
                 "value": "DraggableBehavior::Dropped"
               },
               "parameters": [
-                "jambu",
+                "peach",
                 "Draggable"
               ]
             }
@@ -5514,7 +6405,7 @@
                 "value": "ChangePlan"
               },
               "parameters": [
-                "jambu",
+                "peach",
                 "=",
                 "50"
               ]
@@ -5530,7 +6421,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "jambu",
+                    "peach",
                     "gantungannya",
                     "",
                     "",
@@ -5550,7 +6441,7 @@
                     "value": "Delete"
                   },
                   "parameters": [
-                    "jambu",
+                    "peach",
                     ""
                   ]
                 }
@@ -5564,7 +6455,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "jambu",
+                    "peach",
                     "gantungannya",
                     "",
                     "",
@@ -5578,9 +6469,9 @@
                     "value": "MettreX"
                   },
                   "parameters": [
-                    "jambu",
+                    "peach",
                     "=",
-                    "gantungannya.X()+40"
+                    "gantungannya.X()+36"
                   ]
                 },
                 {
@@ -5588,9 +6479,9 @@
                     "value": "MettreY"
                   },
                   "parameters": [
-                    "jambu",
+                    "peach",
                     "=",
-                    "gantungannya.Y()+124"
+                    "gantungannya.Y()+122"
                   ]
                 },
                 {
@@ -5608,14 +6499,104 @@
                     "value": "SetNumberObjectVariable"
                   },
                   "parameters": [
-                    "jambu",
+                    "peach",
                     "berat",
                     "=",
-                    "2.5"
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "angka_anggur",
+                    "Text",
+                    "=",
+                    "maksimal_anggur - peach.nominal"
                   ]
                 }
               ],
               "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::CompareNumbers"
+                      },
+                      "parameters": [
+                        "PickedInstancesCount(peach)",
+                        "=",
+                        "6"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AjoutObjConcern"
+                      },
+                      "parameters": [
+                        "",
+                        "peach"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "peach",
+                        "id",
+                        "=",
+                        "7"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "EffectCapability::EffectBehavior::EnableEffect"
+                      },
+                      "parameters": [
+                        "peach",
+                        "Effect",
+                        "\"abu-abu\"",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ActivateBehavior"
+                      },
+                      "parameters": [
+                        "peach",
+                        "Draggable",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanObjectVariable"
+                      },
+                      "parameters": [
+                        "peach",
+                        "peach",
+                        "False",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ChangePlan"
+                      },
+                      "parameters": [
+                        "peach",
+                        "=",
+                        "7"
+                      ]
+                    }
+                  ]
+                },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [
@@ -5658,7 +6639,7 @@
                 "value": "CollisionNP"
               },
               "parameters": [
-                "jambu",
+                "peach",
                 "gantungannya",
                 "",
                 "",
@@ -5672,7 +6653,7 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "jambu",
+                "peach",
                 "Draggable",
                 ""
               ]
@@ -5682,10 +6663,10 @@
                 "value": "SetNumberObjectVariable"
               },
               "parameters": [
-                "jambu",
+                "peach",
                 "nominal",
                 "=",
-                "PickedInstancesCount(jambu)"
+                "PickedInstancesCount(peach)"
               ]
             }
           ]
@@ -5779,25 +6760,6 @@
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [],
-              "actions": [
-                {
-                  "type": {
-                    "value": "PlaySoundCanal"
-                  },
-                  "parameters": [
-                    "",
-                    "Ulangi.wav",
-                    "3",
-                    "",
-                    "100",
-                    "1"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
                   "type": {
@@ -5824,6 +6786,17 @@
               "actions": [
                 {
                   "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "reset",
+                    "reset",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "Delete"
                   },
                   "parameters": [
@@ -5846,9 +6819,9 @@
                     "value": "MettreY"
                   },
                   "parameters": [
-                    "random_buah",
+                    "timbangan_random",
                     "=",
-                    "random_buah.y"
+                    "timbangan_random.y"
                   ]
                 },
                 {
@@ -5860,38 +6833,37 @@
                     "=",
                     "timbangan_atas.rotate"
                   ]
-                },
+                }
+              ],
+              "events": [
                 {
-                  "type": {
-                    "value": "EffectCapability::EffectBehavior::EnableEffect"
-                  },
-                  "parameters": [
-                    "jambu",
-                    "Effect",
-                    "\"abu-abu\"",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "EffectCapability::EffectBehavior::EnableEffect"
-                  },
-                  "parameters": [
-                    "peach",
-                    "Effect",
-                    "\"abu-abu\"",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "EffectCapability::EffectBehavior::EnableEffect"
-                  },
-                  "parameters": [
-                    "anggur",
-                    "Effect",
-                    "\"abu-abu\"",
-                    ""
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "settings.SFX",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Ulangi.wav",
+                        "3",
+                        "",
+                        "100",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -5967,16 +6939,6 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "peach",
-                "Draggable",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
                 "jambu",
                 "Draggable",
                 ""
@@ -5987,6 +6949,16 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
+                "peach",
+                "Draggable",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ActivateBehavior"
+              },
+              "parameters": [
                 "suara",
                 "ButtonFSM",
                 "yes"
@@ -6007,150 +6979,13 @@
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
-            {
-              "type": {
-                "value": "ButtonStates::ButtonFSM::IsClicked"
-              },
-              "parameters": [
-                "suara",
-                "ButtonFSM",
-                ""
-              ]
-            },
             {
               "type": {
                 "value": "BooleanVariable"
               },
               "parameters": [
                 "layer",
-                "=",
-                ""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "HideLayer"
-              },
-              "parameters": [
-                "",
-                "\"settings\""
-              ]
-            },
-            {
-              "type": {
-                "value": "ShowLayer"
-              },
-              "parameters": [
-                "",
-                "\"suara\""
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "kembali",
-                "ButtonFSM",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "sfx",
-                "ButtonFSM",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "bgm",
-                "ButtonFSM",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "mati_fsx",
-                "ButtonFSM",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "ActivateBehavior"
-              },
-              "parameters": [
-                "mati_bgm",
-                "ButtonFSM",
-                "yes"
-              ]
-            },
-            {
-              "type": {
-                "value": "SetBooleanVariable"
-              },
-              "parameters": [
-                "layer",
-                "True",
-                ""
-              ]
-            }
-          ],
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "settings.SFX",
-                    "True",
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "PlaySoundCanal"
-                  },
-                  "parameters": [
-                    "",
-                    "Suara.wav",
-                    "3",
-                    "",
-                    "100",
-                    "1"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "ButtonStates::ButtonFSM::IsClicked"
-              },
-              "parameters": [
-                "menu",
-                "ButtonFSM",
+                "False",
                 ""
               ]
             }
@@ -6162,11 +6997,11 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "BooleanVariable"
+                    "value": "ButtonStates::ButtonFSM::IsClicked"
                   },
                   "parameters": [
-                    "settings.SFX",
-                    "True",
+                    "suara",
+                    "ButtonFSM",
                     ""
                   ]
                 }
@@ -6174,22 +7009,160 @@
               "actions": [
                 {
                   "type": {
-                    "value": "PlaySoundCanal"
+                    "value": "HideLayer"
                   },
                   "parameters": [
                     "",
-                    "Menu.wav",
-                    "3",
+                    "\"settings\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ShowLayer"
+                  },
+                  "parameters": [
                     "",
-                    "100",
-                    "1"
+                    "\"suara\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "layer",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "tampilan_suara",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "kembali",
+                    "ButtonFSM",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "sfx",
+                    "ButtonFSM",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "bgm",
+                    "ButtonFSM",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "mati_fsx",
+                    "ButtonFSM",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "mati_bgm",
+                    "ButtonFSM",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SpriteToggleSwitch::SpriteToggleSwitch::Activate"
+                  },
+                  "parameters": [
+                    "Sound_Switch",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SpriteToggleSwitch::SpriteToggleSwitch::Activate"
+                  },
+                  "parameters": [
+                    "Music_Switch",
+                    "yes",
+                    ""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "settings.SFX",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Suara.wav",
+                        "3",
+                        "",
+                        "100",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [],
+              "conditions": [
+                {
+                  "type": {
+                    "value": "ButtonStates::ButtonFSM::IsClicked"
+                  },
+                  "parameters": [
+                    "menu",
+                    "ButtonFSM",
+                    ""
+                  ]
+                }
+              ],
               "actions": [
                 {
                   "type": {
@@ -6211,6 +7184,38 @@
                     ""
                   ]
                 }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "settings.SFX",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySoundCanal"
+                      },
+                      "parameters": [
+                        "",
+                        "Menu.wav",
+                        "3",
+                        "",
+                        "100",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
               ]
             }
           ]
@@ -6260,6 +7265,26 @@
             },
             {
               "type": {
+                "value": "SpriteToggleSwitch::SpriteToggleSwitch::Activate"
+              },
+              "parameters": [
+                "Sound_Switch",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SpriteToggleSwitch::SpriteToggleSwitch::Activate"
+              },
+              "parameters": [
+                "Music_Switch",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
                 "value": "ActivateBehavior"
               },
               "parameters": [
@@ -6295,6 +7320,16 @@
               "parameters": [
                 "mati_bgm",
                 "ButtonFSM",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "tampilan_suara",
+                "False",
                 ""
               ]
             },
@@ -6387,6 +7422,46 @@
             },
             {
               "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "layer",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "tampilan_suara",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SpriteToggleSwitch::SpriteToggleSwitch::Activate"
+              },
+              "parameters": [
+                "Sound_Switch",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SpriteToggleSwitch::SpriteToggleSwitch::Activate"
+              },
+              "parameters": [
+                "Music_Switch",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
                 "value": "ActivateBehavior"
               },
               "parameters": [
@@ -6440,7 +7515,7 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "jambu",
+                "peach",
                 "Draggable",
                 "yes"
               ]
@@ -6450,7 +7525,7 @@
                 "value": "ActivateBehavior"
               },
               "parameters": [
-                "peach",
+                "jambu",
                 "Draggable",
                 "yes"
               ]
@@ -6560,7 +7635,7 @@
               "parameters": [
                 "berat",
                 "=",
-                "(anggur.berat * anggur.nominal) + (peach.berat * peach.nominal) + (jambu.berat * jambu.nominal)"
+                "(anggur.berat * anggur.nominal) + (jambu.berat * jambu.nominal) + (peach.berat * peach.nominal)"
               ]
             }
           ]
@@ -6607,7 +7682,7 @@
                 "timbangan_atas",
                 "Tween",
                 "\"atas\"",
-                "timbangan_atas.rotate+(1.25*berat)",
+                "timbangan_atas.rotate+(1.87*berat)",
                 "\"linear\"",
                 "1",
                 ""
@@ -6618,10 +7693,10 @@
                 "value": "Tween::TweenBehavior::AddObjectPositionYTween2"
               },
               "parameters": [
-                "random_buah",
+                "timbangan_random",
                 "Tween",
                 "\"smngk\"",
-                "random_buah.y - (2.08 * berat)",
+                "timbangan_random.y - (3.12* berat)",
                 "\"linear\"",
                 "0.5",
                 ""
@@ -6635,7 +7710,7 @@
                 "gantungannya",
                 "Tween",
                 "\"timbangannya\"",
-                "gantungannya.y+(2.08*berat)",
+                "gantungannya.y+(3.12*berat)",
                 "\"linear\"",
                 "0.5",
                 ""
@@ -6718,16 +7793,7 @@
               "parameters": []
             }
           ],
-          "actions": [
-            {
-              "type": {
-                "value": "Wait"
-              },
-              "parameters": [
-                "0.5"
-              ]
-            }
-          ],
+          "actions": [],
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -6763,6 +7829,14 @@
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [],
               "actions": [
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.5"
+                  ]
+                },
                 {
                   "type": {
                     "value": "ShowLayer"
@@ -7114,6 +8188,60 @@
       "isLightingLayer": false,
       "isLocked": false,
       "name": "suara",
+      "renderingType": "",
+      "visibility": false,
+      "cameras": [],
+      "effects": [
+        {
+          "effectType": "Scene3D::HemisphereLight",
+          "name": "3D Ambient Hemisphere Light",
+          "doubleParameters": {
+            "elevation": 40,
+            "intensity": 0.33,
+            "rotation": 300
+          },
+          "stringParameters": {
+            "groundColor": "127;127;127",
+            "skyColor": "255;255;255",
+            "top": "Z+"
+          },
+          "booleanParameters": {}
+        },
+        {
+          "effectType": "Scene3D::DirectionalLight",
+          "name": "3D Sun Light",
+          "doubleParameters": {
+            "distanceFromCamera": 1500,
+            "elevation": 40,
+            "frustumSize": 4000,
+            "intensity": 0.75,
+            "minimumShadowBias": 0,
+            "rotation": 300
+          },
+          "stringParameters": {
+            "color": "255;255;255",
+            "shadowQuality": "medium",
+            "top": "Z+"
+          },
+          "booleanParameters": {
+            "isCastingShadow": true
+          }
+        }
+      ]
+    },
+    {
+      "ambientLightColorB": 200,
+      "ambientLightColorG": 200,
+      "ambientLightColorR": 200,
+      "camera2DPlaneMaxDrawingDistance": 5000,
+      "camera3DFarPlaneDistance": 10000,
+      "camera3DFieldOfView": 45,
+      "camera3DNearPlaneDistance": 3,
+      "cameraType": "",
+      "followBaseLayerCamera": false,
+      "isLightingLayer": false,
+      "isLocked": false,
+      "name": "Layer",
       "renderingType": "",
       "visibility": false,
       "cameras": [],
